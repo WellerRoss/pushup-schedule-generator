@@ -1,0 +1,25 @@
+wk,sets,max,tot,avg,,set1,set2,set3,set4,set5,set6,set7,set8,set9,,,,,,,,,,,,
+1,5,3,12,2.40,12 push-ups over 5 sets with a max of 3,2,2,3,2,3,,,,,,,,,,,,,,,,
+2,5,4,16,3.20,16 push-ups over 5 sets with a max of 4,3,4,3,2,4,,,,,,,,,,45,6,24,4.80,24 push-ups over 5 sets with a max of 6,4,6
+3,5,5,22,4.40,22 push-ups over 5 sets with a max of 5,4,5,4,4,5,,,,,,,,,,55,7,26,5.20,26 push-ups over 5 sets with a max of 7,5,7
+4,5,6,24,4.80,24 push-ups over 5 sets with a max of 6,4,6,4,4,6,,,,,,,,,,65,8,30,6.00,30 push-ups over 5 sets with a max of 8,5,8
+5,5,7,26,5.20,26 push-ups over 5 sets with a max of 7,5,7,4,4,6,,,,,,,,,,75,12,45,9.00,45 push-ups over 5 sets with a max of 12,10,7
+6,5,8,30,6.00,30 push-ups over 5 sets with a max of 8,5,8,5,5,7,,,,,,,,,,85,12,50,10.00,50 push-ups over 5 sets with a max of 12,10,8
+7,5,12,45,9.00,45 push-ups over 5 sets with a max of 12,10,7,12,7,9,,,,,,,,,,95,13,55,11.00,55 push-ups over 5 sets with a max of 13,11,9
+8,5,12,50,10.00,50 push-ups over 5 sets with a max of 12,10,8,12,8,12,,,,,,,,,,105,16,63,12.60,63 push-ups over 5 sets with a max of 16,12,16
+9,5,13,55,11.00,55 push-ups over 5 sets with a max of 13,11,9,13,9,13,,,,,,,,,,115,18,72,14.40,72 push-ups over 5 sets with a max of 18,14,18
+10,5,16,63,12.60,63 push-ups over 5 sets with a max of 16,12,16,11,10,14,,,,,,,,,,125,20,80,16.00,80 push-ups over 5 sets with a max of 20,16,20
+11,5,18,72,14.40,72 push-ups over 5 sets with a max of 18,14,18,12,12,16,,,,,,,,,,135,20,86,17.20,86 push-ups over 5 sets with a max of 20,17,20
+12,5,20,80,16.00,80 push-ups over 5 sets with a max of 20,16,20,13,13,18,,,,,,,,,,148,25,100,12.50,100 push-ups over 8 sets with a max of 25,10,10
+13,5,20,86,17.20,86 push-ups over 5 sets with a max of 20,17,20,15,15,19,,,,,,,,,,158,30,120,15.00,120 push-ups over 8 sets with a max of 30,13,13
+14,8,25,100,12.50,100 push-ups over 8 sets with a max of 25,10,10,13,13,10,10,9,25,,,,,,,165,40,130,26.00,130 push-ups over 5 sets with a max of 40,25,30
+15,8,30,120,15.00,120 push-ups over 8 sets with a max of 30,13,13,15,15,12,12,10,30,,,,,,,179,44,150,16.67,150 push-ups over 9 sets with a max of 44,14,14
+16,5,40,130,26.00,130 push-ups over 5 sets with a max of 40,25,30,20,15,40,,,,,,,,,,189,50,170,18.89,170 push-ups over 9 sets with a max of 50,13,13
+17,9,44,150,16.67,150 push-ups over 9 sets with a max of 44,14,14,15,15,14,14,10,10,44,,,,,,196,45,160,26.67,160 push-ups over 6 sets with a max of 45,20,20
+18,9,50,170,18.89,170 push-ups over 9 sets with a max of 50,13,13,17,17,16,16,14,14,50,,,,,,206,50,200,33.33,200 push-ups over 6 sets with a max of 50,20,40
+19,6,45,160,26.67,160 push-ups over 6 sets with a max of 45,20,20,45,20,35,20,,,,,,,,,216,50,220,36.67,220 push-ups over 6 sets with a max of 50,20,35
+20,6,50,200,33.33,200 push-ups over 6 sets with a max of 50,20,40,30,50,30,30,,,,,,,,,227,60,230,32.86,230 push-ups over 7 sets with a max of 60,20,30
+21,6,50,220,36.67,220 push-ups over 6 sets with a max of 50,20,35,50,45,40,30,,,,,,,,,237,60,240,34.29,240 push-ups over 7 sets with a max of 60,20,30
+22,7,60,230,32.86,230 push-ups over 7 sets with a max of 60,20,30,60,30,40,30,20,,,,,,,,247,70,250,35.71,250 push-ups over 7 sets with a max of 70,20,30
+23,7,60,240,34.29,240 push-ups over 7 sets with a max of 60,20,30,60,40,40,30,20,,,,,,,,,,,,,,
+24,7,70,250,35.71,250 push-ups over 7 sets with a max of 70,20,30,70,40,40,30,20,,,,,,,,,,,,,,

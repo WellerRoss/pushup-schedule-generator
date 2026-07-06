@@ -1,0 +1,2 @@
+source .venv/bin/activate
+export GOOGLE_APPLICATION_CREDENTIALS="$HOME/.credentials/google/your-service-account.json"

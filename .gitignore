@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.envrc
+
+# Google service account credentials — never commit these
+*credentials*.json
+service_account*.json
+.credentials/
+
+# Generated plan PDFs (regenerate via the CLI instead of committing output)
+pushups_complex_*.pdf
